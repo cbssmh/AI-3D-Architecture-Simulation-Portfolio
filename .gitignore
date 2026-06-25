@@ -1,0 +1,98 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Build / generated caches
+.next/
+out/
+dist/
+build/
+*.egg-info/
+frontend/tsconfig.tsbuildinfo
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+!*.env.example
+!.env.*.example
+!frontend/.env.local.example
+*.local
+*.secret
+secrets/
+
+# Private keys / certificates
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*.pub
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing
+coverage/
+.pytest_cache/
+
+# Uploaded files / local databases
+uploads/
+backend/uploads/
+*.db
+*.sqlite
+nul
+
+# Generated Cesium assets
+frontend/public/cesium/
+
+# Generated AI / CAD / model artifacts
+ai/data/processed/
+ai/data/raw/
+ai/data/labeled/
+ai/data/output/
+ai/models/
+backend/models/
+frontend/public/models/*
+frontend/public/samples/
+*.glb
+*.gltf
+*.obj
+*.fbx
+*.blend
+*.stl
+.claude/
+frontend/.claude/
+
+# Internal collaboration and deployment documents
+cowork/
+docs/archive/
+docs/lod/
+docs/DEPLOYMENT.md
+EC2_배포_매뉴얼.docx
+sample_report.docx
+*.pptx
+
+# Office temporary files
+~$*
